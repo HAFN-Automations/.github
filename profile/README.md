@@ -1,21 +1,21 @@
 # :de: Willkommen bei **HAFN Automations**
 
-> Das Automatisierungsteam der **[HAFN IT](https://www.hafn.io)** — Prozessautomatisierung fuer interne und externe Ablaeufe.
+> Das Automatisierungsteam der **[HAFN IT](https://www.hafn.io)** — Prozessautomatisierung für interne und externe Abläufe.
 
 ---
 
 ### Unsere Mission
 
-HAFN Automations entwickelt und betreibt Automatisierungsloesungen, die wiederkehrende Prozesse in der Wohnungswirtschaft vereinfachen, beschleunigen und zuverlaessig machen. Ob interne Workflows oder kundenorientierte Ablaeufe — wir automatisieren, was automatisiert werden kann, damit sich unsere Teams und Kunden auf das Wesentliche konzentrieren koennen.
+HAFN Automations entwickelt und betreibt Automatisierungslösungen, die wiederkehrende Prozesse in der Wohnungswirtschaft vereinfachen, beschleunigen und zuverlässig machen. Ob interne Workflows oder kundenorientierte Abläufe — wir automatisieren, was automatisiert werden kann, damit sich unsere Teams und Kunden auf das Wesentliche konzentrieren können.
 
 ### Was wir tun
 
 | Bereich | Beschreibung |
 |---|---|
 | **Interne Prozessautomatisierung** | Automatisierung von IT-Betriebs-, Onboarding- und Verwaltungsprozessen |
-| **Externe Prozessautomatisierung** | Kundenorientierte Workflows, Integrationen und Self-Service-Loesungen |
+| **Externe Prozessautomatisierung** | Kundenorientierte Workflows, Integrationen und Self-Service-Lösungen |
 | **CI/CD & DevOps Pipelines** | Standardisierte Build-, Test- und Deployment-Automatisierung |
-| **Monitoring & Alerting** | Automatisierte Ueberwachung, Eskalation und Incident-Response |
+| **Monitoring & Alerting** | Automatisierte Überwachung, Eskalation und Incident-Response |
 
 ### Technologien & Werkzeuge
 
@@ -23,7 +23,7 @@ HAFN Automations entwickelt und betreibt Automatisierungsloesungen, die wiederke
 
 ### Teamrollen
 
-- **Automation Engineer** — Entwurf und Implementierung von Automatisierungsloesungen
+- **Automation Engineer** — Entwurf und Implementierung von Automatisierungslösungen
 - **DevOps Engineer** — CI/CD-Pipelines und Infrastruktur-Automatisierung
 - **Solution Delivery & Support** — Betrieb, Wartung und Weiterentwicklung
 
