@@ -6,7 +6,7 @@
 
 ### Unsere Mission
 
-HAFN Automations entwickelt und betreibt Automatisierungslösungen, die wiederkehrende Prozesse in der Wohnungswirtschaft vereinfachen, beschleunigen und zuverlässig machen. Ob interne Workflows oder kundenorientierte Abläufe — wir automatisieren, was automatisiert werden kann, damit sich unsere Teams und Kunden auf das Wesentliche konzentrieren können.
+HAFN Automations entwickelt und betreibt Automatisierungslösungen für die **[HAFN IT](https://www.hafn.io)** — einen Cloud-fokussierten IT-Dienstleister und Microsoft CSP. Wir automatisieren wiederkehrende interne und externe Prozesse rund um Azure, Microsoft 365 und Endpoint Management, damit sich unsere Teams und Kunden auf das Wesentliche konzentrieren können.
 
 ### Was wir tun
 
@@ -14,12 +14,12 @@ HAFN Automations entwickelt und betreibt Automatisierungslösungen, die wiederke
 |---|---|
 | **Interne Prozessautomatisierung** | Automatisierung von IT-Betriebs-, Onboarding- und Verwaltungsprozessen |
 | **Externe Prozessautomatisierung** | Kundenorientierte Workflows, Integrationen und Self-Service-Lösungen |
+| **Endpoint Management** | Automatisierte Bereitstellung und Verwaltung von Endgeräten über Microsoft 365 und Azure |
 | **CI/CD & DevOps Pipelines** | Standardisierte Build-, Test- und Deployment-Automatisierung |
-| **Monitoring & Alerting** | Automatisierte Überwachung, Eskalation und Incident-Response |
 
 ### Technologien & Werkzeuge
 
-`GitHub Actions` · `Azure Logic Apps` · `Power Automate` · `Bicep` · `PowerShell` · `Python` · `Azure Functions` · `Terraform`
+`Microsoft Azure` · `Microsoft 365` · `AvePoint` · `GitHub Actions` · `Power Automate` · `PowerShell` · `Bicep` · `Azure Logic Apps`
 
 ### Teamrollen
 
@@ -37,7 +37,7 @@ HAFN Automations entwickelt und betreibt Automatisierungslösungen, die wiederke
 
 ### Our Mission
 
-HAFN Automations builds and operates automation solutions that simplify, accelerate, and ensure reliability for recurring processes in the housing industry. Whether internal workflows or customer-facing operations — we automate what can be automated, so our teams and clients can focus on what truly matters.
+HAFN Automations builds and operates automation solutions for **[HAFN IT](https://www.hafn.io)** — a cloud-focused IT service provider and Microsoft CSP. We automate recurring internal and external processes around Azure, Microsoft 365, and Endpoint Management, so our teams and clients can focus on what truly matters.
 
 ### What We Do
 
@@ -45,12 +45,12 @@ HAFN Automations builds and operates automation solutions that simplify, acceler
 |---|---|
 | **Internal Process Automation** | Automating IT operations, onboarding, and administrative workflows |
 | **External Process Automation** | Customer-facing workflows, integrations, and self-service solutions |
+| **Endpoint Management** | Automated provisioning and management of endpoints via Microsoft 365 and Azure |
 | **CI/CD & DevOps Pipelines** | Standardized build, test, and deployment automation |
-| **Monitoring & Alerting** | Automated observability, escalation, and incident response |
 
 ### Technologies & Tools
 
-`GitHub Actions` · `Azure Logic Apps` · `Power Automate` · `Bicep` · `PowerShell` · `Python` · `Azure Functions` · `Terraform`
+`Microsoft Azure` · `Microsoft 365` · `AvePoint` · `GitHub Actions` · `Power Automate` · `PowerShell` · `Bicep` · `Azure Logic Apps`
 
 ### Team Roles
 
